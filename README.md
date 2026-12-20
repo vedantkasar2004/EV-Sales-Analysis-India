@@ -48,6 +48,12 @@ Example:
 
 [![Overview](Screenshots/overview.png)](https://github.com/vedantkasar2004/EV-Sales-Analysis-India/blob/main/ev_analysis.png)
 
+📊 Live Power BI Dashboard
+
+Explore the interactive EV Sales Analysis India dashboard:
+
+👉 View Interactive Power BI Dashboard  :- https://app.powerbi.com/view?r=eyJrIjoiYmUzMTVmYmYtNWVmMy00Y2Q5LThmZTItODQwNGJkZDgwZTVhIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9
+
 ## 📁 Repository Structure
 ```text
 EV-Sales-Analysis-India/
