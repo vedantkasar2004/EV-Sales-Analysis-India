@@ -46,7 +46,7 @@ Add your Power BI dashboard screenshots here.
 
 Example:
 
-![Overview](Screenshots/overview.png)
+[![Overview](Screenshots/overview.png)](https://github.com/vedantkasar2004/EV-Sales-Analysis-India/blob/main/ev_analysis.png)
 
 ## 📁 Repository Structure
 ```text
